@@ -1,0 +1,9 @@
+{
+  "name": "Hartek CNF Management Portal",
+  "short_name": "Hartek CNF",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#102f53",
+  "description": "CNF preparation, approvals, tracking and closure"
+}
